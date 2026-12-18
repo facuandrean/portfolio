@@ -302,7 +302,7 @@ input:focus-visible {
 
 .about p {
     color: var(--second-gray-text-color);
-    font-size: 1.15rem;
+    font-size: 1rem;
     line-height: 1.6;
 }
 
@@ -312,21 +312,31 @@ input:focus-visible {
 }
 
 .btn-cv {
-    display: inline-block;
-    border: none;
-    padding: 1rem .7rem;
-    background-color: var(--first-gray-icons-color);
-    border-radius: .4rem;
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .85rem 1.35rem;
+    border: 1px solid rgba(83, 207, 190, .4);
+    border-radius: .75rem;
+    background-color: rgba(19, 45, 68, .32);
     cursor: pointer;
-    box-shadow: 0.25rem 0.25rem 1rem var(--box-shadow);
 
-    font-weight: 700;
-    color: var(--second-black-dark-color);
+    font-weight: 500;
+    color: var(--first-white-text-color);
+    transition: transform .25s ease, border-color .25s ease, background-color .25s ease, color .25s ease, box-shadow .25s ease;
 }
 
-.btn-cv:hover {
-    color: var(--second-black-dark-color);
-    opacity: .8;
+.btn-cv i {
+    font-size: .85rem;
+    color: var(--fourth-green-text-color);
+    transition: transform .25s ease;
+}
+
+.btn-cv:active {
+    transform: scale(.98);
+    border-color: rgba(83, 207, 190, .75);
+    background-color: rgba(19, 45, 68, .6);
+    color: var(--fourth-green-text-color);
 }
 
 .projects-container,
@@ -335,30 +345,41 @@ input:focus-visible {
     padding-top: 2rem;
 }
 
-.project-card,
 .job-card {
     width: 100%;
     height: auto;
     display: block;
     margin-bottom: 2rem;
-    padding: 1.5rem;
-    border: 1px solid rgba(203, 213, 225, .12);
-    border-radius: 1rem;
-    background-color: rgba(19, 45, 68, .28);
+    padding: 0 0 2rem 0;
+    border: 1px solid transparent;
+    border-bottom-color: rgba(203, 213, 225, .1);
+    border-radius: 0;
+    background-color: transparent;
     transition: transform .25s ease, border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
 }
 
 .job-card:last-child {
     margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom-color: transparent;
 }
 
-.project-card:hover,
-.job-card:hover {
-    opacity: 1;
-    border-color: rgba(83, 207, 190, .55);
-    background-color: rgba(19, 45, 68, .48);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, .35), 0 0 0 1px rgba(83, 207, 190, .18);
+.project-card {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1.5rem;
+    padding: 1.35rem;
+    border: 1px solid rgba(83, 207, 190, .24);
+    border-radius: 1rem;
+    background-color: rgba(19, 45, 68, .28);
+    transition: transform .25s ease, border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
+}
+
+.project-card:active {
+    transform: scale(.99);
+    border-color: rgba(83, 207, 190, .65);
+    background-color: rgba(19, 45, 68, .55);
 }
 
 .job-time {
@@ -530,10 +551,11 @@ input:focus-visible {
 }
 
 .skill-card {
-    padding: 1.5rem;
-    border: 1px solid rgba(203, 213, 225, .12);
-    border-radius: 1rem;
-    background-color: rgba(19, 45, 68, .28);
+    padding: 0 0 1.5rem 0;
+    border: 1px solid transparent;
+    border-bottom-color: rgba(203, 213, 225, .1);
+    border-radius: 0;
+    background-color: transparent;
 
     display: flex;
     flex-direction: column;
@@ -541,11 +563,9 @@ input:focus-visible {
     transition: transform .25s ease, border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
 }
 
-.skill-card:hover {
-    border-color: rgba(83, 207, 190, .55);
-    background-color: rgba(19, 45, 68, .48);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, .35), 0 0 0 1px rgba(83, 207, 190, .18);
+.skill-card:last-child {
+    padding-bottom: 0;
+    border-bottom-color: transparent;
 }
 
 .skill-card-header {
@@ -567,6 +587,7 @@ input:focus-visible {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: color .25s ease;
 }
 
 .skill-card h3 {
@@ -608,8 +629,8 @@ input:focus-visible {
 
 .contact-card {
     width: 100%;
-    padding: 1.25rem 1.35rem;
-    border: 1px solid rgba(203, 213, 225, .12);
+    padding: 1rem 1.05rem;
+    border: 1px solid rgba(83, 207, 190, .24);
     border-radius: 1rem;
     background-color: rgba(19, 45, 68, .28);
 
@@ -619,12 +640,10 @@ input:focus-visible {
     transition: transform .25s ease, border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
 }
 
-.contact-card--link:hover {
-    opacity: 1;
-    border-color: rgba(83, 207, 190, .55);
-    background-color: rgba(19, 45, 68, .48);
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, .3), 0 0 0 1px rgba(83, 207, 190, .18);
+.contact-card--link:active {
+    transform: scale(.99);
+    border-color: rgba(83, 207, 190, .65);
+    background-color: rgba(19, 45, 68, .55);
 }
 
 .contact-icon {
@@ -637,6 +656,7 @@ input:focus-visible {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: color .25s ease;
 }
 
 .contact-icon img {
@@ -660,7 +680,7 @@ input:focus-visible {
 }
 
 .contact-info p {
-    font-size: 1rem;
+    font-size: clamp(.85rem, 3.6vw, 1rem);
     color: var(--first-white-text-color);
     overflow-wrap: anywhere;
 }
@@ -752,7 +772,7 @@ input:focus-visible {
     }
 
     .about p {
-        font-size: 1.3rem;
+        font-size: 1rem;
     }
 
     .btn-cv {
@@ -786,7 +806,12 @@ input:focus-visible {
 
     .skills-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1.25rem;
+        gap: 1.75rem;
+    }
+
+    .skill-card {
+        padding: 0;
+        border-bottom-color: transparent;
     }
 
     .skill-card h3 {
@@ -798,9 +823,12 @@ input:focus-visible {
         padding: .4rem .8rem;
     }
 
-    .project-card,
-    .job-card {
+    .project-card {
         padding: 1.75rem;
+    }
+
+    .job-card {
+        padding: 0 0 2.5rem 0;
     }
 
     .project-title h3 {
@@ -1017,7 +1045,7 @@ input:focus-visible {
 
     .about p {
         padding: 0;
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     .btn-cv {
@@ -1033,12 +1061,39 @@ input:focus-visible {
     .skills-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1.25rem;
+        margin-inline: -1.5rem;
+        width: calc(100% + 3rem);
     }
 
     .project-card,
-    .job-card,
+    .job-card {
+        padding: 1.5rem;
+        margin-inline: -1.5rem;
+        width: calc(100% + 3rem);
+        border: 1px solid transparent;
+        border-radius: 1rem;
+        background-color: transparent;
+    }
+
+    .job-card:last-child {
+        padding-bottom: 1.5rem;
+    }
+
     .skill-card {
-        padding: 1.75rem;
+        padding: 1.5rem;
+        border: 1px solid transparent;
+        border-radius: 1rem;
+    }
+
+    .skill-card:last-child {
+        padding-bottom: 1.5rem;
+    }
+
+    .contact-card,
+    .contact-card--link {
+        padding: 1.25rem;
+        border-color: transparent;
+        background-color: transparent;
     }
 
     .project-tecnologies span,
@@ -1067,8 +1122,10 @@ input:focus-visible {
 
     .contact-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1.25rem;
+        gap: 1rem;
         padding: 1rem 0;
+        margin-inline: -1.25rem;
+        width: calc(100% + 2.5rem);
     }
 
     .contact-card--full {
@@ -1081,6 +1138,62 @@ input:focus-visible {
         margin-bottom: 0rem;
     }
 
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .btn-cv:hover {
+        opacity: 1;
+        color: var(--fourth-green-text-color);
+        border-color: rgba(83, 207, 190, .75);
+        background-color: rgba(19, 45, 68, .6);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, .3);
+    }
+
+    .btn-cv:hover i {
+        transform: rotate(45deg);
+    }
+
+    .project-card:hover {
+        opacity: 1;
+        border-color: rgba(83, 207, 190, .35);
+        background-color: rgba(19, 45, 68, .4);
+        transform: translateY(-3px);
+        box-shadow: inset 0 1px 0 rgba(226, 232, 240, .08), 0 12px 28px rgba(0, 0, 0, .32);
+    }
+
+    .contact-card--link:hover {
+        opacity: 1;
+        border-color: rgba(83, 207, 190, .35);
+        background-color: rgba(19, 45, 68, .4);
+        transform: translateY(-3px);
+        box-shadow: inset 0 1px 0 rgba(226, 232, 240, .08), 0 10px 24px rgba(0, 0, 0, .3);
+    }
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+
+    .job-card:hover,
+    .skill-card:hover {
+        opacity: 1;
+        border-color: rgba(83, 207, 190, .35);
+        background-color: rgba(19, 45, 68, .4);
+        transform: translateY(-3px);
+        box-shadow: inset 0 1px 0 rgba(226, 232, 240, .08), 0 12px 28px rgba(0, 0, 0, .32);
+    }
+
+    .skill-card:hover .skill-card-icon {
+        color: var(--fourth-green-text-color);
+    }
+}
+
+@media (hover: none) {
+
+    .project-card,
+    .contact-card {
+        border-color: rgba(83, 207, 190, .24);
+        background-color: rgba(19, 45, 68, .28);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
