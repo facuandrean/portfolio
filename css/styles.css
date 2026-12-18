@@ -560,7 +560,8 @@ input:focus-visible {
     flex-shrink: 0;
     border-radius: .6rem;
     background-color: var(--third-blue-dark-color);
-    color: var(--fourth-green-text-color);
+    /* color: var(--fourth-green-text-color); */
+    color: var(--first-gray-icons-color);
     font-size: .95rem;
 
     display: flex;
