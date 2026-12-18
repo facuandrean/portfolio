@@ -32,7 +32,7 @@
     <meta name="twitter:image" content="https://facundoandrean.vercel.app/assets/card.png">
 
     <!-- Favicon -->
-    <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://facundoandrean.vercel.app">
@@ -43,8 +43,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Accesibilidad -->
-    <meta name="theme-color" content="#0f172c">
-    <meta name="msapplication-TileColor" content="#0f172c">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="msapplication-TileColor" content="#0f172a">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
@@ -61,107 +61,101 @@
 
     <main class="main">
 
-        <div class="presentation">
+        <header class="presentation">
 
             <section class="present">
 
                 <h1 class="name">
-                    <a href="/index.html">Facundo Andrean</a>
+                    <a href="index.html">Facundo Andrean</a>
                 </h1>
 
-                <h3 class="profession">Desarrollador Web Full Stack</h3>
+                <p class="profession">Desarrollador Web Full Stack</p>
 
                 <p class="description">Construyo aplicaciones web óptimas y responsivas.</p>
 
             </section>
 
-            <section class="scroll-spy">
+            <nav class="scroll-spy" aria-label="Navegación de secciones">
 
                 <div>
                     <a href="#about">
-                        <div>
-                            <span></span>
-                        </div>
-                        <span>SOBRE MI</span>
+                        <span class="scroll-spy-line" aria-hidden="true"></span>
+                        <span>SOBRE MÍ</span>
                     </a>
                 </div>
 
                 <div>
                     <a href="#experience">
-                        <div>
-                            <span></span>
-                        </div>
+                        <span class="scroll-spy-line" aria-hidden="true"></span>
                         <span>EXPERIENCIA</span>
                     </a>
                 </div>
 
                 <div>
                     <a href="#projects">
-                        <div>
-                            <span></span>
-                        </div>
+                        <span class="scroll-spy-line" aria-hidden="true"></span>
                         <span>PROYECTOS</span>
                     </a>
                 </div>
 
                 <div>
                     <a href="#skills">
-                        <div>
-                            <span></span>
-                        </div>
+                        <span class="scroll-spy-line" aria-hidden="true"></span>
                         <span>MIS HABILIDADES</span>
                     </a>
                 </div>
 
                 <div>
                     <a href="#contact-me">
-                        <div>
-                            <span></span>
-                        </div>
+                        <span class="scroll-spy-line" aria-hidden="true"></span>
                         <span>¡CONTÁCTAME!</span>
                     </a>
                 </div>
 
-            </section>
+            </nav>
 
-            <section class="social-media">
+            <section class="social-media" aria-label="Redes sociales">
 
-                <a href="https://github.com/facuandrean" title="GitHub" target="_blank">
-                    <img src="assets/github.svg" alt="GitHub">
+                <a href="https://github.com/facuandrean" title="GitHub" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/github.svg" alt="GitHub" width="40" height="40">
                 </a>
 
-                <a href="https://www.linkedin.com/in/facundo-andrean/" title="LinkedIn" target="_blank">
-                    <img src="assets/linkedin.svg" alt="LinkedIn">
+                <a href="https://www.linkedin.com/in/facundo-andrean/" title="LinkedIn" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="assets/linkedin.svg" alt="LinkedIn" width="40" height="40">
                 </a>
 
             </section>
 
-        </div>
+        </header>
 
         <div class="information scroll-spy-section" id="about">
 
             <section class="about section">
 
-                <h2 class="section-title">SOBRE MI</h2>
+                <h2 class="section-title">SOBRE MÍ</h2>
 
-                <p>
-                    Soy estudiante avanzado de <b>Ingeniería en Sistemas de Información</b>. Recientemente completé el ciclo técnico de la carrera, defendiendo con éxito mi tesis de <b>Analista Universitario de Sistemas</b>.
-                    <br>
-                    <br>
-                    Mi camino empezó en el <b>Desarrollo Web Frontend</b>, pero mi formación académica me impulsó a mirar más allá. Entender la lógica de los sistemas y los procesos de negocio me hizo sentir que el diseño visual era solo una parte de la solución. Sentía la necesidad de dominar lo que sucede "detrás de escena" para materializar ideas completas.
-                    <br>
-                    <br>
-                    Por eso, me volqué al <b>Desarrollo Web Full Stack</b>, donde puedo aplicar mis conocimientos de analista para crear aplicaciones seguras, eficientes y, sobre todo, escalables. 
-                    <br>
-                    <br>
-                    Me motivan los desafíos técnicos que requieren tanto pensamiento analítico como creatividad para seguir creciendo.
-                    <br>
-                    <br>
-                    ¡Gracias por visitar mi espacio digital!
-                    <br>
-                </p>
+                <div class="about-text">
+                    <p>
+                        Soy estudiante avanzado de <strong>Ingeniería en Sistemas de Información</strong> en la
+                        <strong>UTN FRC</strong> (cursando 4to año), actualmente a falta de un final para obtener el
+                        título de <strong>Analista Universitario de Sistemas</strong> (tesis aprobada).
+                    </p>
+                    <p>
+                        Mi camino empezó en el <strong>Desarrollo Web Frontend</strong>, pero mi formación académica me
+                        impulsó a mirar más allá. Entender la lógica de los sistemas y los procesos de negocio me llevó
+                        a enfocarme en el diseño y creación de sistemas web integrales, desde la arquitectura del
+                        backend y bases de datos hasta la interfaz de usuario.
+                    </p>
+                    <p>
+                        Como <strong>Desarrollador Web Full Stack</strong>, aplico mi criterio técnico y de analista
+                        para construir aplicaciones seguras, eficientes y escalables, buscando siempre desafíos que
+                        impulsen mi crecimiento profesional.
+                    </p>
+                </div>
 
-                <button class="btn-cv" id="btn-cv">Ver Currículum Vitae</button>
+                <a href="assets/archives/Facundo_Andrean_Curriculum_Vitae.pdf" class="btn-cv" id="btn-cv"
+                    target="_blank" rel="noopener noreferrer">Ver Currículum Vitae</a>
 
             </section>
 
@@ -176,33 +170,42 @@
                     <div class="job-card">
 
                         <div class="job-time">
-                            <span>Agosto 2025 - Enero 2026</span>
+                            <span>Agosto 2025 - Febrero 2026</span>
                         </div>
                         <div class="job-title">
-                            <h3>Vitaly</h3>
+                            <h3>Consultorio BoaVida — Vitaly</h3>
                         </div>
                         <div class="job-position">
-                            Desarrollador Full Stack
+                            Desarrollador Full Stack · Proyecto de Tesis
                         </div>
 
-                        <p class="job-description">
-                            Desarrollo integral de una aplicación web para la gestión de consultorios psicológicos, 
-                            optimizando la administración de pacientes, agendas y registros médicos.
-                            <br><br>
-                            Implementé una arquitectura <b>API REST</b> segura con <b>Node.js</b> y <b>Express</b>, utilizando 
-                            autenticación robusta mediante <b>JWT</b> y control de acceso basado en roles (RBAC). 
-                            Diseñé la interfaz con <b>React</b> y <b>Bootstrap</b>, integrando agendas dinámicas y 
-                            gestión de historias clínicas con almacenamiento en la nube.
-                            <br><br>
-                            La solución utiliza una base de datos distribuida con <b>Turso</b> y <b>Drizzle ORM</b>, 
-                            garantizando alta disponibilidad y tiempos de respuesta mínimos.
-                        </p>
+                        <div class="job-description">
+                            <p>
+                                Diseñé y desarrollé en equipo un sistema web de gestión integral a medida para el
+                                consultorio psicológico <strong>BoaVida</strong>, enfocado en la digitalización y
+                                optimización de sus procesos clínicos y administrativos.
+                            </p>
+                            <p>
+                                Construí la <strong>API REST</strong> con <strong>Node.js</strong> y
+                                <strong>Express</strong>, incorporando autenticación con <strong>JWT</strong> y control
+                                de acceso basado en roles (<strong>RBAC</strong>) para proteger información sensible.
+                                Desarrollé la interfaz en <strong>React</strong> y <strong>Bootstrap</strong>,
+                                integrando <strong>FullCalendar</strong> para la gestión dinámica y validación de turnos
+                                en tiempo real.
+                            </p>
+                            <p>
+                                Modelé la base de datos en <strong>Turso (SQLite)</strong> con <strong>Drizzle
+                                    ORM</strong> para minimizar latencia, integré <strong>Cloudinary</strong> para el
+                                almacenamiento de documentación y gestioné el ciclo de vida del proyecto bajo
+                                <strong>SCRUM</strong> con Sprints y entregas incrementales.
+                            </p>
+                        </div>
 
                         <div class="job-tecnologies">
-                            <span>ReactJS</span>
+                            <span>React</span>
                             <span>FullCalendar</span>
                             <span>Bootstrap</span>
-                            <span>NodeJS</span>
+                            <span>Node.js</span>
                             <span>Express</span>
                             <span>API REST</span>
                             <span>JWT</span>
@@ -210,49 +213,10 @@
                             <span>Turso (SQLite)</span>
                             <span>Drizzle ORM</span>
                             <span>Cloudinary</span>
+                            <span>Scrum</span>
                         </div>
 
                     </div>
-
-                    <!-- 
-                    <a href="https://grupojff.vercel.app/" target="_blank" class="job-card">
-
-                        <div class="job-time">
-                            <span>2025-Presente</span>
-                        </div>
-                        <div class="job-title">
-                            <h3>Grupo JFF</h3>
-                        </div>
-                        <div class="job-position">
-                            Desarrollador Frontend
-                        </div>
-
-                        <p class="job-description">
-                            Desarrollo de un sitio web multipágina para una empresa constructora, con el objetivo de
-                            mejorar su presencia digital.
-                            Incluye diferentes secciones como los servicios ofrecidos, proyectos realizados y un
-                            formulario de
-                            contacto.
-                            <br><br>
-                            El sitio fue desarrollado utilizando HTML, CSS, Bootstrap y JavaScript. Se implementó la
-                            librería Glider.js para
-                            la creación de carruseles de imágenes, junto con un diseño responsive adaptable a distintos
-                            dispositivos.
-                            <br><br>
-                            <b>El contenido textual y gráfico final no fue proporcionado por el cliente, por lo cual el
-                                sitio se encuentra en estado de demo funcional.</b>
-                        </p>
-
-                        <div class="job-tecnologies">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Bootstrap</span>
-                            <span>JavaScript</span>
-                            <span>GliderJS</span>
-                        </div> 
-
-                    </a> 
-                    -->
 
                     <div class="job-card">
 
@@ -266,27 +230,38 @@
                             Desarrollador Full Stack
                         </div>
 
-                        <p class="job-description">
-                            Participé en el desarrollo de una aplicación web para la gestión integral de una peluquería.
-                            Incluye funcionalidades como la gestión de turnos, el seguimiento de ingresos mediante un
-                            registro de caja, la administración de empleados y servicios ofrecidos, y el cálculo
-                            automático de pagos a cada empleado según porcentajes acordados.
-                            <br><br>
-                            El backend fue desarrollado con <b>NodeJS</b>, <b></b>Express</b> y <b>JWT</b> para autenticación segura, utilizando
-                            una arquitectura de <b>API REST</b>. La base de datos, alojada en <b></b>Turso</b>, fue mapeada con <b>Drizzle
-                            ORM</b> y <b>SQLite</b>. El frontend se creó con <b>HTML</b>, <b>CSS</b>, <b>JavaScript</b> y <b>Vite</b>. Proyecto desplegado en <b>Vercel</b>.
-                        </p>
+                        <div class="job-description">
+                            <p>
+                                Participé en el desarrollo de una aplicación web para la gestión integral de una
+                                peluquería.
+                                Incluye funcionalidades como la gestión de turnos, el seguimiento de ingresos mediante
+                                un
+                                registro de caja, la administración de empleados y servicios ofrecidos, y el cálculo
+                                automático de pagos a cada empleado según porcentajes acordados.
+                            </p>
+                            <p>
+                                El backend fue desarrollado con <strong>Node.js</strong>, <strong>Express</strong> y
+                                <strong>JWT</strong> para autenticación segura, utilizando
+                                una arquitectura de <strong>API REST</strong>. La base de datos, alojada en
+                                <strong>Turso (SQLite)</strong>, fue mapeada con <strong>Drizzle
+                                    ORM</strong>. El frontend se creó con <strong>HTML</strong>, <strong>CSS</strong>,
+                                <strong>JavaScript</strong> y <strong>Vite</strong>, gestionando el despliegue a
+                                producción en <strong>Vercel</strong>.
+                            </p>
+                        </div>
 
                         <div class="job-tecnologies">
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
-                            <span>NodeJS</span>
+                            <span>Vite</span>
+                            <span>Node.js</span>
                             <span>Express</span>
-                            <span>JWT</span>
-                            <span>SQLite</span>
-                            <span>Drizzle ORM</span>
                             <span>API REST</span>
+                            <span>JWT</span>
+                            <span>Turso (SQLite)</span>
+                            <span>Drizzle ORM</span>
+                            <span>Vercel</span>
                         </div>
 
                     </div>
@@ -303,83 +278,54 @@
 
                 <div class="projects-container">
 
-                    <a href="https://facuandrean.github.io/advice-generator/" target="_blank" class="project-card">
+                    <a href="https://zykanapp.vercel.app/" target="_blank" rel="noopener noreferrer"
+                        class="project-card project-card--featured">
 
-                        <div class="text-card">
-                            <div class="project-title">
-                                <h3>Advice<i class="fa-solid fa-arrow-up"></i>
-                                </h3>
-                            </div>
+                        <div class="project-card-header">
+                            <span class="project-status">En desarrollo</span>
+                        </div>
 
-                            <p class="project-description">Generador de consejos aleatorios. Consumo de API
-                                <b>Advice</b>.
+                        <div class="project-title">
+                            <h3>ZykanApp<i class="fa-solid fa-arrow-up" aria-hidden="true"></i></h3>
+                        </div>
+
+                        <p class="project-subtitle">Aplicación Web de Control Financiero Personal</p>
+
+                        <div class="project-description">
+                            <p>
+                                Plataforma diseñada para centralizar la gestión de finanzas personales:
+                                administración de cuentas, ingresos y egresos, compras en cuotas con tarjetas de
+                                crédito, planes de deudas y cobros con pagos simples o cuotificados, y un dashboard
+                                mensual
+                                interactivo.
                             </p>
-
-                            <div class="project-tecnologies">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>API</span>
-                            </div>
+                            <p>
+                                Además, incorpora un <strong>asistente financiero con IA integrado</strong> que permite
+                                registrar movimientos mediante <strong>texto o notas de voz</strong> con tarjetas de
+                                confirmación previas, además de autenticación segura con cookies first-party.
+                            </p>
                         </div>
 
-                        <picture class="project-img">
-                            <img src="assets/advice.png" alt="Advice">
-                        </picture>
-
-                    </a>
-
-                    <a href="https://facuandrean.github.io/age-calculator/" target="_blank" class="project-card">
-
-                        <div class="text-card">
-                            <div class="project-title">
-                                <h3>Age Calculator<i class="fa-solid fa-arrow-up"></i>
-                                </h3>
-                            </div>
-
-                            <p class="project-description">Cálculo de tiempo que ha transcurrido desde la fecha indicada
-                                hasta la actual.</p>
-
-                            <div class="project-tecnologies">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
+                        <div class="project-tecnologies">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Vite</span>
+                            <span>Zustand</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>API REST</span>
+                            <span>JWT</span>
+                            <span>Turso (SQLite)</span>
+                            <span>Drizzle ORM</span>
+                            <span>Gemini AI</span>
+                            <span>Vercel</span>
                         </div>
-
-                        <picture class="project-img">
-                            <img src="assets/age-calculator.jpg" alt="Age calculator">
-                        </picture>
-
-                    </a>
-
-                    <a href="https://facuandrean.github.io/cocktails/" target="_blank" class="project-card">
-
-                        <div class="text-card">
-                            <div class="project-title">
-                                <h3>Cocktail APP<i class="fa-solid fa-arrow-up"></i>
-                                </h3>
-                            </div>
-
-                            <p class="project-description">Sitio web que brinda información sobre algunos de los
-                                cockteles más conocidos. Consumo de API <b>Cocktails</b>.</p>
-
-                            <div class="project-tecnologies">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>API</span>
-                            </div>
-                        </div>
-
-                        <picture class="project-img">
-                            <img src="assets/cocktails.png" alt="Cocktail APP">
-                        </picture>
 
                     </a>
 
                     <div class="more-projects">
-                        <a href="allprojects.html">Ver todos los proyectos <i class="fa-solid fa-arrow-up"></i></a>
+                        <a href="allprojects.html">Ver archivo completo de proyectos <i class="fa-solid fa-arrow-up"
+                                aria-hidden="true"></i></a>
                     </div>
 
                 </div>
@@ -394,122 +340,66 @@
 
                 <div class="skills-container">
 
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/html5.svg" alt="HTML5">
-                        </picture>
-
-                        <p>HTML5</p>
-
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">
+                                <i class="fa-solid fa-code"></i>
+                            </span>
+                            <h3>Lenguajes y Frontend</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript (ES6+)</span>
+                            <span>TypeScript</span>
+                            <span>React</span>
+                        </div>
                     </div>
 
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/css3-alt.svg" alt="CSS3">
-                        </picture>
-
-                        <p>CSS3</p>
-
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">
+                                <i class="fa-solid fa-server"></i>
+                            </span>
+                            <h3>Backend y APIs</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>API REST</span>
+                            <span>JWT</span>
+                            <span>RBAC</span>
+                        </div>
                     </div>
 
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/bootstrap.svg" alt="Bootstrap">
-                        </picture>
-
-                        <p>BOOTSTRAP</p>
-
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">
+                                <i class="fa-solid fa-database"></i>
+                            </span>
+                            <h3>Bases de datos y ORMs</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>SQLite</span>
+                            <span>Drizzle ORM</span>
+                            <span>Sequelize</span>
+                        </div>
                     </div>
 
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/js.svg" alt="JavaScript">
-                        </picture>
-
-                        <p>JAVASCRIPT</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/nodejs-svgrepo-com.svg" alt="NodeJS">
-                        </picture>
-
-                        <p>NODEJS</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/a1b5cb1f-dae7-4971-ab5b-68efce751b0f.svg" alt="Express JS">
-                        </picture>
-
-                        <p>EXPRESSJS</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/sql-database-generic-svgrepo-com.svg" alt="SQL">
-                        </picture>
-
-                        <p>SQL</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/github.svg" alt="GitHub">
-                        </picture>
-
-                        <p>GIT & GITHUB</p>
-
-                    </div>
-
-                </div>
-
-                <div class="future-skills-container">
-
-                    <div class="future-skills-title">
-                        <h3>APRENDIENDO...</h3>
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/react-logo-programming-2-svgrepo-com.svg" alt="ReactJS">
-                        </picture>
-
-                        <p>REACT JS</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/typescript-svgrepo-com.svg" alt="TypeScript">
-                        </picture>
-
-                        <p>TYPESCRIPT</p>
-
-                    </div>
-
-                    <div class="skills-skill">
-
-                        <picture class="skills-skill-imgs">
-                            <img src="assets/devops-removebg.png" alt="DevOps">
-                        </picture>
-
-                        <p>DEVOPS</p>
-
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </span>
+                            <h3>Herramientas y Metodologías</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Scrum</span>
+                        </div>
                     </div>
 
                 </div>
@@ -525,30 +415,46 @@
                 <div class="contact-cards">
 
                     <div class="contact-card">
-                        <img src="assets/location-dot-solid.svg" alt="Ubicación">
-                        <h5>UBICACIÓN</h5>
-                        <small>Córdoba, Argentina</small>
+                        <div class="contact-icon" aria-hidden="true">
+                            <img src="assets/location-dot-solid.svg" alt="" width="24" height="24" loading="lazy">
+                        </div>
+                        <div class="contact-info">
+                            <h3>UBICACIÓN</h3>
+                            <p>Córdoba, Argentina</p>
+                        </div>
                     </div>
 
-                    <div class="contact-card">
-                        <img src="assets/phone-solid.svg" alt="Teléfono">
-                        <h5>TELÉFONO</h5>
-                        <small><a href="tel:3513496462">+549 351 349-6462</a></small>
-                    </div>
+                    <a href="tel:+5493513496462" class="contact-card contact-card--link">
+                        <div class="contact-icon" aria-hidden="true">
+                            <img src="assets/phone-solid.svg" alt="" width="24" height="24" loading="lazy">
+                        </div>
+                        <div class="contact-info">
+                            <h3>TELÉFONO</h3>
+                            <p>+54 9 351 349-6462</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up contact-arrow" aria-hidden="true"></i>
+                    </a>
 
-                    <div class="contact-card">
-                        <img src="assets/envelope-solid.svg" alt="E-mail">
-                        <h5>E-MAIL</h5>
-                        <small><a href="mailto:facuandrean@gmail.com">facuandrean@gmail.com</a></small>
-                    </div>
+                    <a href="mailto:facundoandrean22@gmail.com"
+                        class="contact-card contact-card--link contact-card--full">
+                        <div class="contact-icon" aria-hidden="true">
+                            <img src="assets/envelope-solid.svg" alt="" width="24" height="24" loading="lazy">
+                        </div>
+                        <div class="contact-info">
+                            <h3>E-MAIL</h3>
+                            <p>facundoandrean22@gmail.com</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up contact-arrow" aria-hidden="true"></i>
+                    </a>
 
                 </div>
             </section>
 
-            <section class="credits">
-                <p>Créditos por el diseño de esta web a <b>Brittany Chiang</b>. Conoce más de su trabajo en <a
-                        href="https://brittanychiang.com/" target="_blank">Portfolio de Brittany</a>.</p>
-            </section>
+            <footer class="credits">
+                <p>Créditos por el diseño de esta web a <strong>Brittany Chiang</strong>. Conoce más de su trabajo en <a
+                        href="https://brittanychiang.com/" target="_blank" rel="noopener noreferrer">Portfolio de
+                        Brittany</a>.</p>
+            </footer>
         </div>
     </main>
 

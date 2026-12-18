@@ -1,23 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Facundo Andrean</title>
+    <title>Todos mis proyectos | Facundo Andrean</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Explora todos los proyectos y trabajos desarrollados por Facundo Andrean como Desarrollador Web Full Stack.">
+    <meta name="author" content="Facundo Andrean">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Todos mis proyectos | Facundo Andrean">
+    <meta property="og:description"
+        content="Listado completo de proyectos y trabajos web desarrollados por Facundo Andrean.">
+    <meta property="og:image" content="https://facundoandrean.vercel.app/assets/card.png">
+    <meta property="og:url" content="https://facundoandrean.vercel.app/allprojects.html">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Todos mis proyectos | Facundo Andrean">
+    <meta name="twitter:description"
+        content="Listado completo de proyectos y trabajos web desarrollados por Facundo Andrean.">
+    <meta name="twitter:image" content="https://facundoandrean.vercel.app/assets/card.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://facundoandrean.vercel.app/allprojects.html">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+    <!-- Accesibilidad -->
+    <meta name="theme-color" content="#0f172a">
+    <meta name="msapplication-TileColor" content="#0f172a">
 
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/styles-projects.css">
 
 </head>
+
 <body>
 
     <div class="radial-background-mobile"></div>
@@ -25,28 +56,28 @@
 
     <main class="ap-container">
 
-        <section class="ap-start">
-            <div class="ap-back">
-                <a href="index.html"><i class="fa-solid fa-arrow-left"></i>Facundo Andrean</a>
-            </div>
+        <header class="ap-start">
+            <nav class="ap-back" aria-label="Volver al inicio">
+                <a href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Facundo Andrean</a>
+            </nav>
             <div class="ap-title">
                 <h1>Todos mis proyectos</h1>
             </div>
-        </section>
+        </header>
 
-        <section class="ap-table">
+        <section class="ap-table" aria-label="Listado de proyectos">
 
             <table class="table">
 
                 <thead class="theader">
 
                     <tr>
-                        <th>Año</th>
-                        <th>Nombre del proyecto</th>
-                        <th>Breve descripción</th>
-                        <th>Hecho como</th>
-                        <th>Construído con</th>
-                        <th>Link</th>
+                        <th scope="col">Año</th>
+                        <th scope="col">Nombre del proyecto</th>
+                        <th scope="col">Breve descripción</th>
+                        <th scope="col">Hecho como</th>
+                        <th scope="col">Construido con</th>
+                        <th scope="col">Link</th>
                     </tr>
 
                 </thead>
@@ -55,25 +86,63 @@
 
                     <tr>
                         <td>
+                            <p>2026</p>
+                        </td>
+                        <td>
+                            <p class="ap-project-link-mobile"><a href="https://zykanapp.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer">ZykanApp <i class="fa-solid fa-arrow-right"
+                                        aria-hidden="true"></i></a></p>
+                            <p class="ap-project-name-desktop">ZykanApp</p>
+                        </td>
+                        <td>
+                            <p>Plataforma diseñada para centralizar la gestión de finanzas personales: administración de
+                                cuentas, ingresos y egresos, compras en cuotas con tarjetas de crédito, planes de deudas
+                                y cobros con pagos simples o cuotificados y un dashboard mensual interactivo.</p>
+                        </td>
+                        <td>
+                            <p>Proyecto propio</p>
+                        </td>
+                        <td class="ap-table-tecnologies">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Vite</span>
+                            <span>Zustand</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>API REST</span>
+                            <span>JWT</span>
+                            <span>Turso (SQLite)</span>
+                            <span>Drizzle ORM</span>
+                            <span>Gemini AI</span>
+                            <span>Vercel</span>
+                        </td>
+                        <td>
+                            <p><a href="https://zykanapp.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                    aria-label="Abrir ZykanApp">URL <i class="fa-solid fa-arrow-right"
+                                        aria-hidden="true"></i></a></p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
                             <p>2025/26</p>
                         </td>
                         <td>
-                            <p>Vitaly</p>
+                            <p>Consultorio BoaVida (Vitaly)</p>
                         </td>
                         <td>
-                            <p>Vitaly</p>
+                            <p>Desarrollo integral en equipo (Proyecto de Tesis) de una aplicación web para la gestión
+                                del consultorio psicológico BoaVida, optimizando pacientes, agendas y registros médicos
+                                bajo metodología Scrum.</p>
                         </td>
                         <td>
-                            <p>Desarrollo integral de una aplicación web para la gestión de consultorios psicológicos, optimizando la administración de pacientes, agendas y registros médicos.</p>
-                        </td>
-                        <td>
-                            <p>Trabajo</p>
+                            <p>Trabajo / Tesis</p>
                         </td>
                         <td class="ap-table-tecnologies">
-                            <span>ReactJS</span>
+                            <span>React</span>
                             <span>FullCalendar</span>
                             <span>Bootstrap</span>
-                            <span>NodeJS</span>
+                            <span>Node.js</span>
                             <span>Express</span>
                             <span>API REST</span>
                             <span>JWT</span>
@@ -81,37 +150,10 @@
                             <span>Turso (SQLite)</span>
                             <span>Drizzle ORM</span>
                             <span>Cloudinary</span>
+                            <span>Scrum</span>
                         </td>
                         <td>
                             <p>Sistema privado</p>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>
-                            <p>2025</p>
-                        </td>
-                        <td>
-                            <p><a href="https://grupojff.vercel.app/" target="_blank">Grupo JFF <i class="fa-solid fa-arrow-right"></i></a></p>
-                        </td>
-                        <td>
-                            <p>Grupo JFF</p>
-                        </td>
-                        <td>
-                            <p>Desarrollé un sitio web multipágina para la empresa Grupo JFF, dedicada a la construcción de casas, con el fin de publicitar su negocio. El sitio se encuentra en estado de demo funcional.</p>
-                        </td>
-                        <td>
-                            <p>Trabajo</p>
-                        </td>
-                        <td class="ap-table-tecnologies">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JAVASCRIPT</span>
-                            <span>BOOTSTRAP</span>
-                            <span>GLIDER JS</span>
-                        </td>
-                        <td>
-                            <p><a href="https://grupojff.vercel.app/" target="_blank">URL <i class="fa-solid fa-arrow-right"></i></a></p>
                         </td>
                     </tr>
 
@@ -123,10 +165,8 @@
                             <p>Peluquería Invasión</p>
                         </td>
                         <td>
-                            <p>Peluquería Invasión</p>
-                        </td>
-                        <td>
-                            <p>Participé en el desarrollo de una aplicación web para la gestión integral de una peluquería.</p> 
+                            <p>Participé en el desarrollo de una aplicación web para la gestión integral de una
+                                peluquería.</p>
                         </td>
                         <td>
                             <p>Trabajo</p>
@@ -135,12 +175,14 @@
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
-                            <span>NodeJS</span>
+                            <span>Vite</span>
+                            <span>Node.js</span>
                             <span>Express</span>
-                            <span>JWT</span>
-                            <span>SQLite</span>
-                            <span>Drizzle ORM</span>
                             <span>API REST</span>
+                            <span>JWT</span>
+                            <span>Turso (SQLite)</span>
+                            <span>Drizzle ORM</span>
+                            <span>Vercel</span>
                         </td>
                         <td>
                             <p>Sistema privado</p>
@@ -152,13 +194,14 @@
                             <p>2023/24</p>
                         </td>
                         <td>
-                            <p><a href="https://sopcomandoslinux.vercel.app/" target="_blank">Comandos de terminal <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p class="ap-project-link-mobile"><a href="https://sopcomandoslinux.vercel.app/"
+                                    target="_blank" rel="noopener noreferrer">Comandos de terminal <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+                            <p class="ap-project-name-desktop">Comandos de terminal</p>
                         </td>
                         <td>
-                            <p>Comandos de la terminal</p>
-                        </td>
-                        <td>
-                            <p>Desarrollé una página web informativa acerca de los comandos comúnmente utilizados en la consola de linux y sobre cómo hacer uso de ellos.</p>
+                            <p>Desarrollé una página web informativa acerca de los comandos comúnmente utilizados en la
+                                consola de Linux y sobre cómo hacer uso de ellos.</p>
                         </td>
                         <td>
                             <p>Proyecto / Práctica</p>
@@ -166,12 +209,14 @@
                         <td class="ap-table-tecnologies">
                             <span>HTML</span>
                             <span>CSS</span>
-                            <span>JAVASCRIPT</span>
-                            <span>NODE JS</span>
-                            <span>EXPRESS JS</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
                         </td>
                         <td>
-                            <p><a href="https://sopcomandoslinux.vercel.app/" target="_blank">URL <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p><a href="https://sopcomandoslinux.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                    aria-label="Abrir proyecto Comandos de terminal">URL <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                         </td>
                     </tr>
 
@@ -180,13 +225,15 @@
                             <p>2023</p>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/cocktails/" target="_blank">Cocktails <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p class="ap-project-link-mobile"><a href="https://facuandrean.github.io/cocktails/"
+                                    target="_blank" rel="noopener noreferrer">Cocktails <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+                            <p class="ap-project-name-desktop">Cocktails</p>
                         </td>
                         <td>
-                            <p>Cocktails</p>
-                        </td>
-                        <td>
-                            <p>Desarrollé una página web de cockteles en la que muestro información que consumo de la API Cocktails. Muestro distintos tragos, los ingredientes que lleva y un video relacionado sobre cómo preparlos.</p>
+                            <p>Desarrollé una página web de cócteles en la que muestro información que consumo de la API
+                                Cocktails. Muestro distintos tragos, los ingredientes que lleva y un video relacionado
+                                sobre cómo prepararlos.</p>
                         </td>
                         <td>
                             <p>Proyecto / Práctica</p>
@@ -194,11 +241,13 @@
                         <td class="ap-table-tecnologies">
                             <span>HTML</span>
                             <span>CSS</span>
-                            <span>JAVASCRIPT</span>
+                            <span>JavaScript</span>
                             <span>API</span>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/cocktails/" target="_blank">URL <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p><a href="https://facuandrean.github.io/cocktails/" target="_blank"
+                                    rel="noopener noreferrer" aria-label="Abrir proyecto Cocktails">URL <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                         </td>
                     </tr>
 
@@ -207,14 +256,15 @@
                             <p>2023</p>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/age-calculator/" target="_blank">Age Calculator <i class="fa-solid fa-arrow-right"></i></a></p>
-                        </td>
-                        <td>
-                            <p>Age Calculator</p>
+                            <p class="ap-project-link-mobile"><a href="https://facuandrean.github.io/age-calculator/"
+                                    target="_blank" rel="noopener noreferrer">Age Calculator <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+                            <p class="ap-project-name-desktop">Age Calculator</p>
                         </td>
                         <td>
                             <p>
-                                Desarrollé una calculadora de edad en la que el usuario ingresa una fecha cualquiera y ésta le devuelve cuántos tiempo ha pasado hasta la fecha ingresada.
+                                Desarrollé una calculadora de edad en la que el usuario ingresa una fecha cualquiera y
+                                ésta le devuelve cuánto tiempo ha pasado hasta la fecha ingresada.
                             </p>
                         </td>
                         <td>
@@ -223,10 +273,12 @@
                         <td class="ap-table-tecnologies">
                             <span>HTML</span>
                             <span>CSS</span>
-                            <span>JAVASCRIPT</span>
+                            <span>JavaScript</span>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/age-calculator/" target="_blank">URL <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p><a href="https://facuandrean.github.io/age-calculator/" target="_blank"
+                                    rel="noopener noreferrer" aria-label="Abrir proyecto Age Calculator">URL <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                         </td>
                     </tr>
 
@@ -235,13 +287,14 @@
                             <p>2022</p>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/advice-generator/" target="_blank">Advice <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p class="ap-project-link-mobile"><a href="https://facuandrean.github.io/advice-generator/"
+                                    target="_blank" rel="noopener noreferrer">Advice <i class="fa-solid fa-arrow-right"
+                                        aria-hidden="true"></i></a></p>
+                            <p class="ap-project-name-desktop">Advice</p>
                         </td>
                         <td>
-                            <p>Advice</p>
-                        </td>
-                        <td>
-                            <p>Desarrollé una página web que consume la API Advice Slip y muestra consejos aleatorios.</p>
+                            <p>Desarrollé una página web que consume la API Advice Slip y muestra consejos aleatorios.
+                            </p>
                         </td>
                         <td>
                             <p>Proyecto / Práctica</p>
@@ -249,11 +302,13 @@
                         <td class="ap-table-tecnologies">
                             <span>HTML</span>
                             <span>CSS</span>
-                            <span>JAVASCRIPT</span>
+                            <span>JavaScript</span>
                             <span>API</span>
                         </td>
                         <td>
-                            <p><a href="https://facuandrean.github.io/advice-generator/" target="_blank">URL <i class="fa-solid fa-arrow-right"></i></a></p>
+                            <p><a href="https://facuandrean.github.io/advice-generator/" target="_blank"
+                                    rel="noopener noreferrer" aria-label="Abrir proyecto Advice">URL <i
+                                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
                         </td>
                     </tr>
 
@@ -268,4 +323,5 @@
     <script src="https://kit.fontawesome.com/489d45fb25.js" crossorigin="anonymous"></script>
     <script src="js/main.js" type="module"></script>
 </body>
+
 </html>

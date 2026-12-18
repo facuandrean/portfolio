@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Facundo Andrean">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172c47"/>
+      <stop offset="100%" stop-color="#0b1222"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7d8"/>
+      <stop offset="100%" stop-color="#38b2ac"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded glass-card base -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="#53cfbe" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Geometric F with diagonal cuts parallel to the code slash -->
+  <path fill="#e2e8f0" d="M11 16 H31.5 L29.1 22.5 H17.5 V29.2 H26.7 L24.3 35.7 H17.5 V48 H11 Z"/>
+
+  <!-- Right leg of A -->
+  <path fill="#e2e8f0" d="M39.5 16 H43.2 L53 48 H46.2 L38.2 21.5 Z"/>
+
+  <!-- Teal code slash "/" forming left leg of A -->
+  <path fill="url(#teal)" d="M25.5 48 L37.2 16 H43.5 L31.8 48 Z"/>
+
+  <!-- Minimalist node dot centered cleanly inside the A -->
+  <circle cx="39.2" cy="42" r="3.1" fill="url(#teal)"/>
+</svg>

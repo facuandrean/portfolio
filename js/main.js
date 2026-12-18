@@ -1,16 +1,13 @@
 import { radialBackground } from "./radial-background.js";
 import { scrollSpy } from "./scroll-spy.js";
 
-const innerWidth = window.innerWidth;
-
-document.addEventListener('DOMContentLoaded', () => {
+const init = () => {
     scrollSpy();
-    
-    if (innerWidth > 420) {
-        radialBackground();
-    }
-})
+    radialBackground();
+};
 
-document.getElementById('btn-cv').addEventListener('click', () => {
-    window.open('assets/archives/Facundo_Andrean_Curriculum_Vitae.pdf', '_blank');
-});
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+} else {
+    init();
+}
